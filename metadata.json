@@ -1,0 +1,7 @@
+{
+  "name": "Amirait Digital Solutions",
+  "description": "A premium, high-tech digital marketing and IT services agency platform featuring AI-powered strategy consulting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
